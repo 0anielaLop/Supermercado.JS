@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/Exitazo.css">
+    <title>EXITAZO</title>
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light pt-4 mt-5">
+      <div class="container-fluid">     
+        <!--Menú izq-->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <!--Dropdown Tienda-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="" id="tiendaDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Tienda
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="tiendaDropdown">
+               <li><a class="dropdown-item" href="panaderia.html">Panadería</a></li>
+               <li><a class="dropdown-item" href="carnes.html">Carnes</a></li>
+               <li><a class="dropdown-item" href="lacteos.html">Lácteos</a></li>
+               <li><a class="dropdown-item" href="ferreteria.html">Ferretería</a></li>
+               <li><a class="dropdown-item" href="jugueteria.html">Juguetería</a></li>
+               <li><a class="dropdown-item" href="aseo.html">Aseo Personal</a></li>
+              </ul>
+            </li>
+          <!--Sobre Nosotros-->
+          <li class="nav-item">
+            <a class="nav-link" href="info.html">Sobre Nosotros</a>
+          </li>
+        </ul>
+
+        <!--EXITAZO-->
+        <a class="navbar-brand navbar-brand-center fw-bold" href="Inicio.html">EXITAZO</a>
+
+        <!--Menú derecha-->
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+        <!--Lupa para barra de navegacion-->
+        <li class="nav-item d-flex align-items-center position-relative">
+          <input type="text" class="form-control search-input collapsed" placeholder="Buscar producto..." />
+          <button class="btn btn-link search-btn">
+          <i class="bi bi-search"></i>
+          </button>
+        </li>
+
+          <!--Login con dropdown-->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              🌐 Login </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="loginDropdown">
+
+              <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar Sesión</a></li>
+              <li><a class="dropdown-item" href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Registrarse </a></li>
+            </ul>
+          </li>
+
+          <!--Carrito-->
+        <li class="nav-item">
+          <a class="nav-link" href="#" id="toggleCarrito">🛒 Carrito</a>
+        </li>
+
+        </ul>
+      </div>
+    </nav>
+    
+    <main class="container-fluid my-5">
+    <div class="row">
+      
+      <!--Columna categorias-->
+      <div id="col-categorias" class="col-md-12">
+        <!-- Carrusel -->
+      <div id="carouselDestacados" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner" id="carousel-dinamico">
+          <!-- Los ítems se generan dinámicamente en JS -->
+        </div>
+
+        <!-- Botones laterales -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestacados" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDestacados" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+
+        <div class="row" id="contenedor-productos">
+
+          <!--Panadera-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/panaderiafondo.jpg" class="card-img-top img-fluid" alt="Panadería" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Panadería 🥖</h5>
+                <p class="card-text">Deliciosos panes, galletas y productos horneados frescos.</p>
+                <a href="panaderia.html" class="btn btn-primary">Ir a Panadería</a>
+              </div>
+            </div>
+          </section>
+
+          <!--Carnes-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/carnesfondo.jpg" class="card-img-top" alt="Carnes" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Carnes 🥩</h5>
+                <p class="card-text">Cortes de res, pollo y cerdo de la más alta calidad.</p>
+                <a href="carnes.html" class="btn btn-primary">Ir a Carnes</a>
+              </div>
+            </div>
+          </section>
+
+          <!--Lcteos-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/lacteosfondo.jpg" class="card-img-top" alt="Lácteos" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Lácteos 🥛</h5>
+                <p class="card-text">Leche, quesos y yogures siempre frescos y nutritivos.</p>
+                <a href="lacteos.html" class="btn btn-primary">Ir a Lácteos</a>
+              </div>
+            </div>
+          </section>
+
+          <!--Ferretera-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/ferreteriafondo.jpg" class="card-img-top" alt="Ferretería" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Ferretería 🔧</h5>
+                <p class="card-text">Herramientas y materiales para todos tus proyectos.</p>
+                <a href="ferreteria.html" class="btn btn-primary">Ir a Ferretería</a>
+              </div>
+            </div>
+          </section>
+
+          <!--Juguetera-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/jugueteriafondo.jpg" class="card-img-top img-fluid" alt="Juguetería" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Juguetería 🎲</h5>
+                <p class="card-text">Diversión garantizada con juguetes para todas las edades.</p>
+                <a href="jugueteria.html" class="btn btn-primary">Ir a Juguetería</a>
+              </div>
+            </div>
+          </section>
+
+          <!--Aseo Personal-->
+          <section class="col-md-4 mb-4">
+            <div class="card h-100">
+              <img src="img/aseofondo.jpg" class="card-img-top img-fluid" alt="Aseo Personal" style="object-fit: cover; height: 200px;">
+              <div class="card-body">
+                <h5 class="card-title">Aseo Personal 🧴</h5>
+                <p class="card-text">Productos de higiene y cuidado personal al mejor precio.</p>
+                <a href="aseo.html" class="btn btn-primary">Ir a Aseo</a>
+              </div>
+            </div>
+          </section>
+
+        </div>
+      </div>
+          
+      <!--Columna carrito-->
+      <div id="col-carrito" class="col-md-4 d-none">
+        <h2>Carrito</h2>
+        <div id="contenedor-carrito"></div>
+      </div>
+
+    </div>
+  </main>
+
+    
+    <!--Footer-->
+     <footer class="bg-dark text-light pt-4 mt-5">
+        <div class="container">
+              <div class="row">      
+      <!--Columna izq-->
+      <article class="col-md-4">
+        <!--Logo-->
+        <h5 class="mb-3">EXITAZO</h5>        
+        <!--Men -->
+        <ul class="list-unstyled">
+          <li><a href="Inicio.html" class="text-light text-decoration-none">Inicio</a></li>
+          <li><a href="info.html" class="text-light text-decoration-none">Sobre Nosotros</a></li>
+          <li><a href="carrito.html" class="text-light text-decoration-none">🛒 Carrito</a></li>
+        </ul>
+        
+        <!--Redes sociales-->
+        <div class="mt-3">
+          <a href="https://wa.me/573006534153" target="_blank" class="text-light me-3"><i class="bi bi-whatsapp"></i></a>
+          <a href="https://www.linkedin.com/in/daniela-lopez-873485310" target="_blank" class="text-light me-3"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/0anielaLop" target="_blank" class="text-light"><i class="bi bi-github"></i></a>
+        </div>
+      </article>
+
+      <!--Columna centro-->
+      <section class="col-md-4 text-center">
+        <p class="mb-1">Programa realizado por Daniela Lopez</p>
+        <p class="mb-1">Bogotá, Colombia 2025</p>
+        <p class="mb-1">Contacto: <a href="mailto:danilalopcia@gmail.com" class="text-light">danilalopcia@gmail.com</a></p>
+        <p class="mb-0">Versión 1.0</p>
+      </section>
+
+      <!-- Columna derecha d-block vertical-->
+       <div class="col-md-4 text-end d-flex flex-column align-items-end">
+      <a href="#" class="btn btn-outline-light btn-sm mb-2 w-auto" data-bs-toggle="modal" data-bs-target="#loginModal">
+        Iniciar Sesión</a>
+      <a href="#" class="btn btn-light btn-sm w-auto" data-bs-toggle="modal" data-bs-target="#registerModal">
+        Registrarse</a>
+      </div>
+
+
+    <!--derechos-->
+    <div class="row mt-3">
+      <div class="col text-center">
+        <hr class="border-secondary">
+        <p class="mb-0">&copy; 2025 EXITAZO ©. Todos los derechos reservados. Proyecto académico.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!--Bootstrap Icons-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<!--Modal Login-->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginModalLabel">Iniciar Sesión</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="emailLogin" class="form-label">Correo</label>
+            <input type="email" class="form-control" id="emailLogin" placeholder="usuario@ejemplo.com">
+          </div>
+          <div class="mb-3">
+            <label for="passwordLogin" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="passwordLogin" placeholder="********">
+          </div>
+          <button type="submit" class="btn btn-primary">Ingresar</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--Modal Registro-->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="registerModalLabel">Registrarse</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="nameRegister" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="nameRegister" placeholder="Ingrese su nombre">
+          </div>
+          <div class="mb-3">
+            <label for="emailRegister" class="form-label">Correo</label>
+            <input type="email" class="form-control" id="emailRegister" placeholder="usuario@ejemplo.com">
+          </div>
+          <div class="mb-3">
+            <label for="passwordRegister" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="passwordRegister" placeholder="********">
+          </div>
+          <button type="submit" class="btn btn-success">Crear Cuenta</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/productos.js"></script>
+  <script src="js/carrito.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
